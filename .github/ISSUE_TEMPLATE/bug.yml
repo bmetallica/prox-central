@@ -1,0 +1,47 @@
+name: Bug / Fehler
+description: Something does not work / Etwas funktioniert nicht
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public! / Öffentlich!** No passwords, tokens, keys or server addresses. / Keine Passwörter, Tokens, Schlüssel oder Serveradressen.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens? / Was passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Schritte dorthin
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / Was hast du erwartet?
+    validations:
+      required: false
+  - type: input
+    id: app
+    attributes:
+      label: App version / App-Version
+      placeholder: "0.6.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version / Handy und Android-Version
+      placeholder: "Pixel 9, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Proxmox product and version / Proxmox-Produkt und -Version
+      placeholder: "PVE 9.3 / PBS 4"
+    validations:
+      required: false
